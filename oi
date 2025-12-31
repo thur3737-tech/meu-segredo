@@ -1,0 +1,68 @@
+          <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>...</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: url("fundo.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+  color: white;
+  text-align: center;
+}
+.box {
+  background: rgba(0,0,0,0.6);
+  padding: 30px;
+  border-radius: 20px;
+}
+button {
+  margin-top: 20px;
+  padding: 14px 25px;
+  border-radius: 20px;
+  border: none;
+  background: #ff5fa2;
+  color: white;
+  font-size: 16px;
+}
+#step2, #pedido {
+  display: none;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <p id="step1">Algumas coisas a gente guarda por medo…</p>
+
+  <button onclick="mostrar()">Continuar</button>
+
+  <p id="step2">Promete não rir? Eu pensei muito antes disso…</p>
+
+  <div id="pedido">
+    <h2>Quer namorar comigo? 💗</h2>
+    <a href="mailto:tereskaarthur7@gmail.com?subject=Ela%20aceitou!">
+      <button>Sim</button>
+    </a>
+  </div>
+</div>
+
+<script>
+function mostrar() {
+  document.getElementById("step1").style.display = "none";
+  document.querySelector("button").style.display = "none";
+  document.getElementById("step2").style.display = "block";
+
+  setTimeout(() => {
+    document.getElementById("step2").style.display = "none";
+    document.getElementById("pedido").style.display = "block";
+  }, 2500);
+}
+</script>
+
+</body>
+</html>
